@@ -91,16 +91,20 @@
   "intrinsic/geometry/api/shapes.cc": "intrinsic_sdk/intrinsic/geometry/api/shapes.cc",
   "intrinsic/geometry/api/shapes.h": "intrinsic_sdk/intrinsic/geometry/api/shapes.h",
   "intrinsic/geometry/api/triangle.h": "intrinsic_sdk/intrinsic/geometry/api/triangle.h",
-  "intrinsic/geometry/compatibility/io.cc": "intrinsic/geometry/compatibility/io.cc",
-  "intrinsic/geometry/compatibility/io.h": "intrinsic/geometry/compatibility/io.h",
-  "intrinsic/geometry/internal/legacy/point_cloud/ai_scene_to_point_cloud.cc": "intrinsic/geometry/internal/legacy/point_cloud/ai_scene_to_point_cloud.cc",
-  "intrinsic/geometry/internal/legacy/point_cloud/ai_scene_to_point_cloud.h": "intrinsic/geometry/internal/legacy/point_cloud/ai_scene_to_point_cloud.h",
-  "intrinsic/geometry/internal/legacy/point_cloud/load_point_cloud_from_buffer.cc": "intrinsic/geometry/internal/legacy/point_cloud/load_point_cloud_from_buffer.cc",
-  "intrinsic/geometry/internal/legacy/point_cloud/load_point_cloud_from_buffer.h": "intrinsic/geometry/internal/legacy/point_cloud/load_point_cloud_from_buffer.h",
+  "intrinsic/geometry/compatibility/io.cc": "intrinsic_runtime/intrinsic/geometry/compatibility/io.cc",
+  "intrinsic/geometry/compatibility/io.h": "intrinsic_runtime/intrinsic/geometry/compatibility/io.h",
+  "intrinsic/geometry/gltf/gltf_io.cc": "intrinsic_sdk/intrinsic/geometry/gltf/gltf_io.cc",
+  "intrinsic/geometry/gltf/gltf_io.h": "intrinsic_sdk/intrinsic/geometry/gltf/gltf_io.h",
+  "intrinsic/geometry/gltf/gltf_materials.cc": "intrinsic_sdk/intrinsic/geometry/gltf/gltf_materials.cc",
+  "intrinsic/geometry/gltf/gltf_materials.h": "intrinsic_sdk/intrinsic/geometry/gltf/gltf_materials.h",
+  "intrinsic/geometry/internal/legacy/point_cloud/ai_scene_to_point_cloud.cc": "intrinsic_runtime/intrinsic/geometry/internal/legacy/point_cloud/ai_scene_to_point_cloud.cc",
+  "intrinsic/geometry/internal/legacy/point_cloud/ai_scene_to_point_cloud.h": "intrinsic_runtime/intrinsic/geometry/internal/legacy/point_cloud/ai_scene_to_point_cloud.h",
   "intrinsic/geometry/internal/mesh/concatenate_meshes.cc": "intrinsic_sdk/intrinsic/geometry/internal/mesh/concatenate_meshes.cc",
   "intrinsic/geometry/internal/mesh/concatenate_meshes.h": "intrinsic_sdk/intrinsic/geometry/internal/mesh/concatenate_meshes.h",
   "intrinsic/geometry/internal/mesh/io/ai_scene_to_mesh.cc": "intrinsic_sdk/intrinsic/geometry/internal/mesh/io/ai_scene_to_mesh.cc",
   "intrinsic/geometry/internal/mesh/io/ai_scene_to_mesh.h": "intrinsic_sdk/intrinsic/geometry/internal/mesh/io/ai_scene_to_mesh.h",
+  "intrinsic/geometry/internal/mesh/io/check_gltf_binary_header.cc": "intrinsic_sdk/intrinsic/geometry/internal/mesh/io/check_gltf_binary_header.cc",
+  "intrinsic/geometry/internal/mesh/io/check_gltf_binary_header.h": "intrinsic_sdk/intrinsic/geometry/internal/mesh/io/check_gltf_binary_header.h",
   "intrinsic/geometry/internal/mesh/io/load_ai_scene_from_buffer.cc": "intrinsic_sdk/intrinsic/geometry/internal/mesh/io/load_ai_scene_from_buffer.cc",
   "intrinsic/geometry/internal/mesh/io/load_ai_scene_from_buffer.h": "intrinsic_sdk/intrinsic/geometry/internal/mesh/io/load_ai_scene_from_buffer.h",
   "intrinsic/geometry/internal/mesh/io/load_ai_scene_from_file.cc": "intrinsic_sdk/intrinsic/geometry/internal/mesh/io/load_ai_scene_from_file.cc",
@@ -151,6 +155,7 @@
   "intrinsic/geometry/proto/point_cloud.proto": "intrinsic_apis/intrinsic/geometry/proto/point_cloud.proto",
   "intrinsic/geometry/proto/primitives.proto": "intrinsic_apis/intrinsic/geometry/proto/primitives.proto",
   "intrinsic/geometry/proto/renderable.proto": "intrinsic_apis/intrinsic/geometry/proto/renderable.proto",
+  "intrinsic/geometry/proto/transformed_geometry_storage_refs.proto": "intrinsic_apis/intrinsic/geometry/proto/transformed_geometry_storage_refs.proto",
   "intrinsic/geometry/proto/triangle_mesh.proto": "intrinsic_apis/intrinsic/geometry/proto/triangle_mesh.proto",
   "intrinsic/geometry/proto/v1/axis_aligned_bounding_box.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/axis_aligned_bounding_box.proto",
   "intrinsic/geometry/proto/v1/exact_geometry.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/exact_geometry.proto",
@@ -160,8 +165,6 @@
   "intrinsic/geometry/proto/v1/geometry_storage_refs.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/geometry_storage_refs.proto",
   "intrinsic/geometry/proto/v1/inline_geometry.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/inline_geometry.proto",
   "intrinsic/geometry/proto/v1/material.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/material.proto",
-  "intrinsic/geometry/proto/v1/octree.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/octree.proto",
-  "intrinsic/geometry/proto/v1/octree_wrapping.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/octree_wrapping.proto",
   "intrinsic/geometry/proto/v1/point_cloud.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/point_cloud.proto",
   "intrinsic/geometry/proto/v1/primitive_shape.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/primitive_shape.proto",
   "intrinsic/geometry/proto/v1/primitives.proto": "intrinsic_apis/intrinsic/geometry/proto/v1/primitives.proto",
@@ -274,6 +277,8 @@
   "intrinsic/kinematics/ik/constrained/nlopt/nlopt_constrained_ik.h": "intrinsic_kinematics/intrinsic/kinematics/ik/constrained/nlopt/nlopt_constrained_ik.h",
   "intrinsic/kinematics/ik/constrained/nlopt_constrained_ik_solver.cc": "intrinsic_kinematics/intrinsic/kinematics/ik/constrained/nlopt_constrained_ik_solver.cc",
   "intrinsic/kinematics/ik/constrained/nlopt_constrained_ik_solver.h": "intrinsic_kinematics/intrinsic/kinematics/ik/constrained/nlopt_constrained_ik_solver.h",
+  "intrinsic/kinematics/ik/ik_helper.cc": "intrinsic_kinematics/intrinsic/kinematics/ik/ik_helper.cc",
+  "intrinsic/kinematics/ik/ik_helper.h": "intrinsic_kinematics/intrinsic/kinematics/ik/ik_helper.h",
   "intrinsic/kinematics/ik/inverse_kinematics_factory.cc": "intrinsic_kinematics/intrinsic/kinematics/ik/inverse_kinematics_factory.cc",
   "intrinsic/kinematics/ik/inverse_kinematics_factory.h": "intrinsic_kinematics/intrinsic/kinematics/ik/inverse_kinematics_factory.h",
   "intrinsic/kinematics/ik/inverse_kinematics_interface.h": "intrinsic_kinematics/intrinsic/kinematics/ik/inverse_kinematics_interface.h",
@@ -318,6 +323,9 @@
   "intrinsic/kinematics/model_interface.h": "intrinsic_kinematics/intrinsic/kinematics/model_interface.h",
   "intrinsic/kinematics/model_interface_details.cc": "intrinsic_kinematics/intrinsic/kinematics/model_interface_details.cc",
   "intrinsic/kinematics/model_interface_details.h": "intrinsic_kinematics/intrinsic/kinematics/model_interface_details.h",
+  "intrinsic/kinematics/proto/frame_cartesian_limits.proto": "intrinsic_kinematics/intrinsic/kinematics/proto/frame_cartesian_limits.proto",
+  "intrinsic/kinematics/proto/frame_cartesian_limits_conversion.cc": "intrinsic_kinematics/intrinsic/kinematics/proto/frame_cartesian_limits_conversion.cc",
+  "intrinsic/kinematics/proto/frame_cartesian_limits_conversion.h": "intrinsic_kinematics/intrinsic/kinematics/proto/frame_cartesian_limits_conversion.h",
   "intrinsic/kinematics/proto/kinematics.proto": "intrinsic_apis/intrinsic/kinematics/proto/kinematics.proto",
   "intrinsic/kinematics/proto/kinematics_conversion.cc": "intrinsic_kinematics/intrinsic/kinematics/proto/kinematics_conversion.cc",
   "intrinsic/kinematics/proto/kinematics_conversion.h": "intrinsic_kinematics/intrinsic/kinematics/proto/kinematics_conversion.h",
@@ -632,6 +640,8 @@
   "intrinsic/motion_planning/trajectory_planning/topp/topp_polynomial_roots.h": "intrinsic_motion_planning/intrinsic/motion_planning/trajectory_planning/topp/topp_polynomial_roots.h",
   "intrinsic/motion_planning/trajectory_planning/topp/topp_polynomials.cc": "intrinsic_motion_planning/intrinsic/motion_planning/trajectory_planning/topp/topp_polynomials.cc",
   "intrinsic/motion_planning/trajectory_planning/topp/topp_polynomials.h": "intrinsic_motion_planning/intrinsic/motion_planning/trajectory_planning/topp/topp_polynomials.h",
+  "intrinsic/motion_planning/trajectory_planning/topp/topp_selection_criteria.cc": "intrinsic_motion_planning/intrinsic/motion_planning/trajectory_planning/topp/topp_selection_criteria.cc",
+  "intrinsic/motion_planning/trajectory_planning/topp/topp_selection_criteria.h": "intrinsic_motion_planning/intrinsic/motion_planning/trajectory_planning/topp/topp_selection_criteria.h",
   "intrinsic/motion_planning/trajectory_planning/topp/topp_solver_commons.cc": "intrinsic_motion_planning/intrinsic/motion_planning/trajectory_planning/topp/topp_solver_commons.cc",
   "intrinsic/motion_planning/trajectory_planning/topp/topp_solver_commons.h": "intrinsic_motion_planning/intrinsic/motion_planning/trajectory_planning/topp/topp_solver_commons.h",
   "intrinsic/motion_planning/trajectory_planning/topp/topp_trajectory_result.cc": "intrinsic_motion_planning/intrinsic/motion_planning/trajectory_planning/topp/topp_trajectory_result.cc",
@@ -646,8 +656,8 @@
   "intrinsic/platform/common/buffers/rt_queue_buffer.h": "intrinsic_sdk/intrinsic/platform/common/buffers/rt_queue_buffer.h",
   "intrinsic/resources/proto/geometric_resource_data.proto": "intrinsic/resources/proto/geometric_resource_data.proto",
   "intrinsic/resources/proto/resource_instance.proto": "intrinsic/resources/proto/resource_instance.proto",
-  "intrinsic/scene/config/scene_object_config.cc": "intrinsic/scene/config/scene_object_config.cc",
-  "intrinsic/scene/config/scene_object_config.h": "intrinsic/scene/config/scene_object_config.h",
+  "intrinsic/scene/config/scene_object_config.cc": "intrinsic_runtime/intrinsic/scene/config/scene_object_config.cc",
+  "intrinsic/scene/config/scene_object_config.h": "intrinsic_runtime/intrinsic/scene/config/scene_object_config.h",
   "intrinsic/scene/constants.h": "intrinsic_sdk/intrinsic/scene/constants.h",
   "intrinsic/scene/conversion/object_properties_conversion.cc": "intrinsic_sdk/intrinsic/scene/conversion/object_properties_conversion.cc",
   "intrinsic/scene/conversion/object_properties_conversion.h": "intrinsic_sdk/intrinsic/scene/conversion/object_properties_conversion.h",
@@ -687,6 +697,7 @@
   "intrinsic/simulation/gazebo/type_conversion.h": "intrinsic_sdk/intrinsic/simulation/gazebo/type_conversion.h",
   "intrinsic/simulation/world/sim_plugins.cc": "intrinsic/simulation/world/sim_plugins.cc",
   "intrinsic/simulation/world/sim_plugins.h": "intrinsic/simulation/world/sim_plugins.h",
+  "intrinsic/skills/proto/footprint.proto": "intrinsic_apis/intrinsic/skills/proto/footprint.proto",
   "intrinsic/skills/proto/motion_targets.proto": "intrinsic_apis/intrinsic/skills/proto/motion_targets.proto",
   "intrinsic/skills/proto/skill_parameter_metadata.proto": "intrinsic_apis/intrinsic/skills/proto/skill_parameter_metadata.proto",
   "intrinsic/util/aggregate_type.h": "intrinsic_sdk/intrinsic/util/aggregate_type.h",
@@ -755,14 +766,8 @@
   "intrinsic/util/time/elapsed_timer.h": "intrinsic_sdk/intrinsic/util/time/elapsed_timer.h",
   "intrinsic/util/time/time.cc": "intrinsic_sdk/intrinsic/util/time/time.cc",
   "intrinsic/util/time/time.h": "intrinsic_sdk/intrinsic/util/time/time.h",
-  "intrinsic/util/unique_id.cc": "intrinsic/util/unique_id.cc",
-  "intrinsic/util/unique_id.h": "intrinsic/util/unique_id.h",
-  "intrinsic/utils/ik_helper.cc": "intrinsic/utils/ik_helper.cc",
-  "intrinsic/utils/ik_helper.h": "intrinsic/utils/ik_helper.h",
-  "intrinsic/utils/proto_conversion/blue_wrappers.cc": "intrinsic/utils/proto_conversion/blue_wrappers.cc",
-  "intrinsic/utils/proto_conversion/blue_wrappers.h": "intrinsic/utils/proto_conversion/blue_wrappers.h",
-  "intrinsic/utils/proto_conversion/blue_wrappers_no_using.h": "intrinsic/utils/proto_conversion/blue_wrappers_no_using.h",
-  "intrinsic/utils/proto_conversion/proto_conversion.h": "intrinsic/utils/proto_conversion/proto_conversion.h",
+  "intrinsic/util/unique_id.cc": "intrinsic_sdk/intrinsic/util/unique_id.cc",
+  "intrinsic/util/unique_id.h": "intrinsic_sdk/intrinsic/util/unique_id.h",
   "intrinsic/world/aspects/chained_robot_cartesian_kinematic_view.cc": "intrinsic/world/aspects/chained_robot_cartesian_kinematic_view.cc",
   "intrinsic/world/aspects/chained_robot_cartesian_kinematic_view.h": "intrinsic/world/aspects/chained_robot_cartesian_kinematic_view.h",
   "intrinsic/world/aspects/entity_deferred_ik_problem.cc": "intrinsic/world/aspects/entity_deferred_ik_problem.cc",
@@ -902,7 +907,8 @@
   "intrinsic/world/proto/geometry_component.proto": "intrinsic_apis/intrinsic/world/proto/geometry_component.proto",
   "intrinsic/world/proto/kinematics_component.proto": "intrinsic_apis/intrinsic/world/proto/kinematics_component.proto",
   "intrinsic/world/proto/object_world_refs.proto": "intrinsic_apis/intrinsic/world/proto/object_world_refs.proto",
-  "intrinsic/world/proto/object_world_updates.proto": "intrinsic_sdk/intrinsic/world/proto/object_world_updates.proto",
+  "intrinsic/world/proto/object_world_service.proto": "intrinsic_sdk/intrinsic/world/proto/object_world_service.proto",
+  "intrinsic/world/proto/object_world_updates.proto": "intrinsic_apis/intrinsic/world/proto/object_world_updates.proto",
   "intrinsic/world/proto/physics_component.proto": "intrinsic_apis/intrinsic/world/proto/physics_component.proto",
   "intrinsic/world/proto/ppr_component.proto": "intrinsic/world/proto/ppr_component.proto",
   "intrinsic/world/proto/projector_component.proto": "intrinsic/world/proto/projector_component.proto",
@@ -915,12 +921,11 @@
   "intrinsic/world/proto/user_data_component.proto": "intrinsic/world/proto/user_data_component.proto",
   "intrinsic/world/proto/world_entity.proto": "intrinsic/world/proto/world_entity.proto",
   "intrinsic/world/proto/world_fragment.proto": "intrinsic/world/proto/world_fragment.proto",
-  "intrinsic/world/proto/world_updates.proto": "intrinsic/world/proto/world_updates.proto",
+  "intrinsic/world/proto/world_updates.proto": "intrinsic_apis/intrinsic/world/proto/world_updates.proto",
   "intrinsic/world/robot_payload/robot_payload.cc": "intrinsic_sdk/intrinsic/world/robot_payload/robot_payload.cc",
   "intrinsic/world/robot_payload/robot_payload.h": "intrinsic_sdk/intrinsic/world/robot_payload/robot_payload.h",
   "intrinsic/world/robot_payload/robot_payload_base.cc": "intrinsic_sdk/intrinsic/world/robot_payload/robot_payload_base.cc",
   "intrinsic/world/robot_payload/robot_payload_base.h": "intrinsic_sdk/intrinsic/world/robot_payload/robot_payload_base.h",
-  "intrinsic/world/service/world_service.proto": "intrinsic/world/service/world_service.proto",
   "intrinsic/world/update_world.cc": "intrinsic/world/update_world.cc",
   "intrinsic/world/update_world.h": "intrinsic/world/update_world.h",
   "intrinsic/world/util/entity_search_util.cc": "intrinsic/world/util/entity_search_util.cc",
@@ -937,9 +942,9 @@
   "intrinsic/world/world_entity_acl_spec.cc": "intrinsic/world/world_entity_acl_spec.cc",
   "intrinsic/world/world_entity_acl_spec.h": "intrinsic/world/world_entity_acl_spec.h",
   "third_party/ros2/ros_interfaces/jazzy/builtin_interfaces/msg/time.proto": "third_party/ros2/ros_interfaces/jazzy/builtin_interfaces/msg/time.proto",
-  "third_party/simple_lru_cache/simple_lru_cache.h": "third_party/simple_lru_cache/simple_lru_cache.h",
-  "third_party/simple_lru_cache/simple_lru_cache_inl.h": "third_party/simple_lru_cache/simple_lru_cache_inl.h",
-  "third_party/thorough_hash/thorough_hash.h": "third_party/thorough_hash/thorough_hash.h"
+  "third_party/simple_lru_cache/simple_lru_cache.h": "intrinsic_sdk/third_party/simple_lru_cache/simple_lru_cache.h",
+  "third_party/simple_lru_cache/simple_lru_cache_inl.h": "intrinsic_sdk/third_party/simple_lru_cache/simple_lru_cache_inl.h",
+  "third_party/thorough_hash/thorough_hash.h": "intrinsic_sdk/third_party/thorough_hash/thorough_hash.h"
  },
  "packages": {
   "intrinsic/assets/proto": {
@@ -1268,9 +1273,12 @@
     },
     {
      "deps": [
+      "//intrinsic/geometry/gltf:gltf_io",
+      "//intrinsic/geometry/gltf:gltf_materials",
       "//intrinsic/geometry/proto/v1:material_cc_proto",
       "//intrinsic/util/status:status_macros",
       ":material",
+      ":material_properties",
       ":renderable",
       "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/status:statusor",
@@ -1416,39 +1424,32 @@
      "deps": [
       "//intrinsic/eigenmath:eigenmath",
       "//intrinsic/geometry/internal/legacy/point_cloud:ai_scene_to_point_cloud",
-      "//intrinsic/geometry/internal/legacy/point_cloud:load_point_cloud_from_buffer",
       "//intrinsic/geometry/internal/mesh/io:ai_scene_to_mesh",
+      "//intrinsic/geometry/internal/mesh/io:check_gltf_binary_header",
       "//intrinsic/geometry/internal/mesh/io:load_ai_scene_from_buffer",
       "//intrinsic/geometry/internal/mesh/io:restrict_importer",
       "//intrinsic/geometry/internal/mesh:mesh",
+      "//intrinsic/geometry/internal/point_cloud:pts_to_ai_scene",
       "//intrinsic/geometry/internal/point_cloud:pts_to_point_cloud",
       "//intrinsic/geometry/internal/util:export_as_gltf",
       "//intrinsic/geometry/proto/v1:exact_geometry_cc_proto",
       "//intrinsic/geometry/proto/v1:geometric_transform_cc_proto",
       "//intrinsic/geometry/proto/v1:geometry_cc_proto",
-      "//intrinsic/geometry/proto/v1:geometry_options_cc_proto",
       "//intrinsic/geometry/proto/v1:geometry_storage_refs_cc_proto",
       "//intrinsic/geometry/proto/v1:inline_geometry_cc_proto",
-      "//intrinsic/geometry/proto/v1:octree_cc_proto",
-      "//intrinsic/geometry/proto/v1:octree_wrapping_cc_proto",
-      "//intrinsic/geometry/proto/v1:point_cloud_cc_proto",
       "//intrinsic/geometry/proto/v1:primitive_shape_cc_proto",
       "//intrinsic/geometry/proto/v1:primitives_cc_proto",
       "//intrinsic/geometry/proto/v1:renderable_cc_proto",
       "//intrinsic/geometry/proto/v1:transformed_geometry_cc_proto",
       "//intrinsic/geometry/proto/v1:transformed_primitive_shape_cc_proto",
       "//intrinsic/geometry/proto/v1:transformed_primitive_shape_set_cc_proto",
-      "//intrinsic/geometry/proto/v1:triangle_mesh_cc_proto",
       "//intrinsic/geometry/shapes:shapes",
-      "//intrinsic/math/proto:vector3_cc_proto",
-      "//intrinsic/util/object_store:object_ref",
       "//intrinsic/util/status:status_builder",
       "//intrinsic/util/status:status_macros",
       ":exact_geometry",
       ":geometry",
       ":renderable",
       "@abseil-cpp//absl/container:flat_hash_set",
-      "@abseil-cpp//absl/log:log",
       "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/status:statusor",
       "@abseil-cpp//absl/strings:strings",
@@ -1659,6 +1660,7 @@
     {
      "deps": [
       "//intrinsic/eigenmath:eigenmath",
+      "//intrinsic/geometry/gltf:gltf_io",
       "//intrinsic/geometry/internal/mesh/io:load_ai_scene_from_file",
       "//intrinsic/geometry/internal/mesh:load_mesh_file_with_scale",
       "//intrinsic/geometry/internal/mesh:memoized_mesh_from_triangle_mesh",
@@ -1667,7 +1669,6 @@
       "//intrinsic/geometry/proto/v1:material_cc_proto",
       "//intrinsic/geometry/shapes:geometry_shape",
       "//intrinsic/geometry/shapes:shapes",
-      "//intrinsic/math:pose3",
       "//intrinsic/util/status:status_macros",
       ":affine_transform_of_geometry",
       ":apply_material_properties",
@@ -1683,7 +1684,8 @@
       "@abseil-cpp//absl/strings:strings",
       "@assimp//:assimp",
       "@or_tools//ortools/base:file",
-      "@or_tools//ortools/base:path"
+      "@or_tools//ortools/base:path",
+      "@tinygltf//:tinygltf"
      ],
      "hdrs": [
       "shapes.h"
@@ -1756,6 +1758,43 @@
     }
    ]
   },
+  "intrinsic/geometry/gltf": {
+   "exports": [],
+   "targets": [
+    {
+     "deps": [
+      "@abseil-cpp//absl/log:log",
+      "@abseil-cpp//absl/status:status",
+      "@abseil-cpp//absl/status:statusor",
+      "@abseil-cpp//absl/strings:string_view",
+      "@abseil-cpp//absl/strings:strings",
+      "@tinygltf//:tinygltf"
+     ],
+     "hdrs": [
+      "gltf_io.h"
+     ],
+     "kind": "cc_library",
+     "name": "gltf_io",
+     "srcs": [
+      "gltf_io.cc"
+     ]
+    },
+    {
+     "deps": [
+      "@abseil-cpp//absl/strings:string_view",
+      "@tinygltf//:tinygltf"
+     ],
+     "hdrs": [
+      "gltf_materials.h"
+     ],
+     "kind": "cc_library",
+     "name": "gltf_materials",
+     "srcs": [
+      "gltf_materials.cc"
+     ]
+    }
+   ]
+  },
   "intrinsic/geometry/internal/legacy/point_cloud": {
    "exports": [],
    "targets": [
@@ -1775,28 +1814,6 @@
      "name": "ai_scene_to_point_cloud",
      "srcs": [
       "ai_scene_to_point_cloud.cc"
-     ]
-    },
-    {
-     "deps": [
-      "//intrinsic/eigenmath:eigenmath",
-      "//intrinsic/geometry/internal/mesh/io:load_ai_scene_from_buffer",
-      "//intrinsic/geometry/internal/point_cloud:point_cloud_riegeli_coder",
-      "//intrinsic/geometry/shapes:shapes",
-      "//intrinsic/util/object_store:object_ref",
-      "//intrinsic/util/object_store:object_store",
-      "//intrinsic/util/status:status_macros",
-      ":ai_scene_to_point_cloud",
-      "@abseil-cpp//absl/status:statusor",
-      "@assimp//:assimp"
-     ],
-     "hdrs": [
-      "load_point_cloud_from_buffer.h"
-     ],
-     "kind": "cc_library",
-     "name": "load_point_cloud_from_buffer",
-     "srcs": [
-      "load_point_cloud_from_buffer.cc"
      ]
     }
    ]
@@ -1999,9 +2016,25 @@
     },
     {
      "deps": [
+      "@abseil-cpp//absl/status:status",
+      "@abseil-cpp//absl/strings:string_view",
+      "@abseil-cpp//absl/strings:strings"
+     ],
+     "hdrs": [
+      "check_gltf_binary_header.h"
+     ],
+     "kind": "cc_library",
+     "name": "check_gltf_binary_header",
+     "srcs": [
+      "check_gltf_binary_header.cc"
+     ]
+    },
+    {
+     "deps": [
       "//intrinsic/eigenmath:eigenmath",
       "//intrinsic/geometry/internal/point_cloud:pts_to_ai_scene",
       "//intrinsic/util/status:status_macros",
+      ":check_gltf_binary_header",
       ":restrict_importer",
       "@abseil-cpp//absl/log:check",
       "@abseil-cpp//absl/log:log",
@@ -2402,6 +2435,17 @@
     },
     {
      "deps": [
+      "//intrinsic/math/proto:matrix_proto",
+      ":geometry_storage_refs_proto"
+     ],
+     "kind": "proto_library",
+     "name": "transformed_geometry_storage_refs_proto",
+     "srcs": [
+      "transformed_geometry_storage_refs.proto"
+     ]
+    },
+    {
+     "deps": [
       ":triangle_mesh_proto"
      ],
      "kind": "cc_proto_library",
@@ -2555,40 +2599,6 @@
      "name": "material_proto",
      "srcs": [
       "material.proto"
-     ]
-    },
-    {
-     "deps": [
-      ":octree_proto"
-     ],
-     "kind": "cc_proto_library",
-     "name": "octree_cc_proto"
-    },
-    {
-     "deps": [
-      ":axis_aligned_bounding_box_proto"
-     ],
-     "kind": "proto_library",
-     "name": "octree_proto",
-     "srcs": [
-      "octree.proto"
-     ]
-    },
-    {
-     "deps": [
-      ":octree_wrapping_proto"
-     ],
-     "kind": "cc_proto_library",
-     "name": "octree_wrapping_cc_proto"
-    },
-    {
-     "deps": [
-      ":octree_proto"
-     ],
-     "kind": "proto_library",
-     "name": "octree_wrapping_proto",
-     "srcs": [
-      "octree_wrapping.proto"
      ]
     },
     {
@@ -2784,6 +2794,7 @@
       ":geometry_deserializer",
       ":geometry_library",
       ":geometry_serializer",
+      "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/status:statusor"
      ],
      "hdrs": [
@@ -2801,6 +2812,7 @@
       "//intrinsic/geometry/api:geometry_options",
       "//intrinsic/geometry/proto/v1:geometry_storage_refs_cc_proto",
       "//intrinsic/geometry/proto:geometry_storage_refs_cc_proto",
+      "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/status:statusor"
      ],
      "hdrs": [
@@ -2824,7 +2836,6 @@
      "deps": [
       "//intrinsic/geometry/api:geometry",
       "//intrinsic/geometry/proto/v1:geometry_storage_refs_cc_proto",
-      "//intrinsic/geometry/proto:geometry_storage_refs_cc_proto",
       "@abseil-cpp//absl/status:statusor"
      ],
      "hdrs": [
@@ -2842,15 +2853,11 @@
       "//intrinsic/geometry/api:exact_geometry",
       "//intrinsic/geometry/api:geometry",
       "//intrinsic/geometry/api:geometry_fingerprint",
-      "//intrinsic/geometry/api:geometry_options",
       "//intrinsic/geometry/api:io",
       "//intrinsic/geometry/api:renderable",
       "//intrinsic/geometry/api:renderable_generation",
-      "//intrinsic/geometry/compatibility:io",
       "//intrinsic/geometry/proto/v1:geometry_storage_refs_cc_proto",
       "//intrinsic/geometry/proto/v1:material_cc_proto",
-      "//intrinsic/geometry/proto:geometry_cc_proto",
-      "//intrinsic/geometry/proto:geometry_storage_refs_cc_proto",
       "//intrinsic/util/status:status_macros",
       "//intrinsic/world/gzfile:gzfile",
       ":geometry_deserializer",
@@ -3033,6 +3040,7 @@
       "//intrinsic/eigenmath:eigenmath",
       "//intrinsic/icon/utils:fixed_str_cat",
       "//intrinsic/icon/utils:fixed_string",
+      "//intrinsic/icon/utils:realtime_status",
       "//intrinsic/icon/utils:realtime_status_macro",
       "//intrinsic/icon/utils:realtime_status_or",
       "//intrinsic/kinematics/types:to_fixed_string",
@@ -3383,6 +3391,7 @@
      "deps": [
       "@abseil-cpp//absl/base:log_severity",
       "@abseil-cpp//absl/log:check",
+      "@abseil-cpp//absl/strings:str_format",
       "@abseil-cpp//absl/time:time"
      ],
      "hdrs": [
@@ -3886,6 +3895,35 @@
      "name": "chain_inverse_kinematics",
      "srcs": [
       "chain_inverse_kinematics.cc"
+     ]
+    },
+    {
+     "deps": [
+      "//intrinsic/eigenmath:eigenmath",
+      "//intrinsic/icon/utils:realtime_status_macro",
+      "//intrinsic/kinematics/types:joint_limits",
+      "//intrinsic/kinematics/types:joint_state",
+      "//intrinsic/kinematics:group",
+      "//intrinsic/kinematics:skeleton",
+      "//intrinsic/math:pose3",
+      "//intrinsic/util/status:status_macros",
+      ":ik_solvers",
+      ":inverse_kinematics_factory",
+      ":inverse_kinematics_interface",
+      ":sanitize_ik",
+      "@abseil-cpp//absl/flags:flag",
+      "@abseil-cpp//absl/log:check",
+      "@abseil-cpp//absl/log:log",
+      "@abseil-cpp//absl/status:statusor",
+      "@abseil-cpp//absl/types:span"
+     ],
+     "hdrs": [
+      "ik_helper.h"
+     ],
+     "kind": "cc_library",
+     "name": "ik_helper",
+     "srcs": [
+      "ik_helper.cc"
      ]
     },
     {
@@ -4629,6 +4667,45 @@
    "targets": [
     {
      "deps": [
+      ":frame_cartesian_limits_proto"
+     ],
+     "kind": "cc_proto_library",
+     "name": "frame_cartesian_limits_cc_proto"
+    },
+    {
+     "deps": [
+      "//intrinsic/icon/proto:cart_space_conversion",
+      "//intrinsic/kinematics/types:cartesian_limits",
+      "//intrinsic/math:proto_conversion",
+      "//intrinsic/util/status:status_macros",
+      ":frame_cartesian_limits_cc_proto",
+      "@abseil-cpp//absl/status:status",
+      "@abseil-cpp//absl/status:statusor",
+      "@abseil-cpp//absl/strings:str_format",
+      "@abseil-cpp//absl/strings:string_view"
+     ],
+     "hdrs": [
+      "frame_cartesian_limits_conversion.h"
+     ],
+     "kind": "cc_library",
+     "name": "frame_cartesian_limits_conversion",
+     "srcs": [
+      "frame_cartesian_limits_conversion.cc"
+     ]
+    },
+    {
+     "deps": [
+      "//intrinsic/icon/proto:cart_space_proto",
+      "//intrinsic/math/proto:pose_proto"
+     ],
+     "kind": "proto_library",
+     "name": "frame_cartesian_limits_proto",
+     "srcs": [
+      "frame_cartesian_limits.proto"
+     ]
+    },
+    {
+     "deps": [
       ":kinematics_proto"
      ],
      "kind": "cc_proto_library",
@@ -4715,7 +4792,9 @@
     },
     {
      "deps": [
-      "//intrinsic/eigenmath:eigenmath"
+      "//intrinsic/eigenmath:eigenmath",
+      "//intrinsic/icon/utils:fixed_string",
+      "//intrinsic/math:pose3"
      ],
      "hdrs": [
       "cartesian_limits.h"
@@ -6383,6 +6462,7 @@
       "//intrinsic/motion_planning/proto/v1:robot_specification_cc_proto",
       "//intrinsic/motion_planning/proto:motion_specification_proto_utils",
       "//intrinsic/stats:scoped_span",
+      "//intrinsic/util/status:ret_check",
       "//intrinsic/util/status:status_builder",
       "//intrinsic/util/status:status_macros",
       "//intrinsic/world/collision/util:collision_world_util",
@@ -6397,6 +6477,7 @@
       ":motion_planning_path_segment_type_utils",
       ":motion_planning_utils",
       ":robot_specification",
+      ":trajectory_generation_utils",
       ":trajectory_generation_with_fallback",
       ":trajectory_parameterizer",
       ":trajectory_segment",
@@ -6583,10 +6664,12 @@
     {
      "deps": [
       "//intrinsic/eigenmath:eigenmath",
+      "//intrinsic/icon/proto:cart_space_cc_proto",
       "//intrinsic/icon/proto:joint_space_cc_proto",
       "//intrinsic/kinematics/types:cartesian_limits",
       "//intrinsic/kinematics/types:joint_limits",
       "//intrinsic/kinematics/types:joint_limits_xd",
+      "//intrinsic/math:pose3",
       "//intrinsic/motion_planning/path_planning/planners:linear_cartesian_motion_path_planner_configs_cc_proto",
       "//intrinsic/motion_planning/path_planning/planners:pipeline_configs_cc_proto",
       "//intrinsic/motion_planning/path_planning/planners:rrt_configs_cc_proto",
@@ -6600,8 +6683,17 @@
       "//intrinsic/util/status:status_macros",
       "//intrinsic/util:eigen",
       "//intrinsic/world/collision:collision_context_cc_proto",
+      "//intrinsic/world/component:attachment_component",
       "//intrinsic/world/objects:object_world",
-      "@abseil-cpp//absl/status:statusor"
+      "//intrinsic/world/objects:object_world_ids",
+      "//intrinsic/world:entity",
+      "//intrinsic/world:entity_id",
+      "//intrinsic/world:world",
+      "@abseil-cpp//absl/status:status",
+      "@abseil-cpp//absl/status:statusor",
+      "@abseil-cpp//absl/strings:string_view",
+      "@abseil-cpp//absl/strings:strings",
+      "@abseil-cpp//absl/types:span"
      ],
      "hdrs": [
       "robot_specification.h"
@@ -6641,6 +6733,7 @@
       "//intrinsic/motion_planning/proto/v1:motion_planner_service_cc_proto",
       "//intrinsic/motion_planning/proto/v1:motion_planning_error_cc_proto",
       "//intrinsic/motion_planning/trajectory_planning/path_refinement:path_refinement_utils",
+      "//intrinsic/motion_planning/trajectory_planning/topp:topp_selection_criteria",
       "//intrinsic/motion_planning/trajectory_planning/topp:trajectory_with_optional_path_samples",
       "//intrinsic/motion_planning/trajectory_planning:trajectory_utils",
       "//intrinsic/util/status:annotate",
@@ -6651,6 +6744,7 @@
       ":motion_planner_flags",
       ":motion_planner_interface",
       ":motion_planning_error_utils",
+      ":motion_planning_path_segment_type_utils",
       ":motion_planning_utils",
       ":trajectory_generation_utils",
       ":trajectory_parameterizer",
@@ -7008,6 +7102,7 @@
       "//intrinsic/icon/proto:cart_space_conversion",
       "//intrinsic/icon/proto:eigen_conversion",
       "//intrinsic/icon/proto:joint_space_cc_proto",
+      "//intrinsic/kinematics/proto:frame_cartesian_limits_conversion",
       "//intrinsic/kinematics/types:cartesian_limits",
       "//intrinsic/kinematics/types:joint_limits",
       "//intrinsic/math:pose3",
@@ -7044,6 +7139,7 @@
      "deps": [
       "//intrinsic/icon/proto:cart_space_proto",
       "//intrinsic/icon/proto:joint_space_proto",
+      "//intrinsic/kinematics/proto:frame_cartesian_limits_proto",
       "//intrinsic/kinematics/types:joint_limits_proto",
       "//intrinsic/math/proto:pose_proto",
       "//intrinsic/motion_planning/proto/v1:motion_events_proto",
@@ -7682,6 +7778,9 @@
      "alwayslink": true,
      "deps": [
       "//intrinsic/eigenmath:eigenmath",
+      "//intrinsic/kinematics/types:joint_limits",
+      "//intrinsic/kinematics/types:joint_limits_xd",
+      "//intrinsic/motion_planning/motion_planner:motion_planning_error_utils",
       "//intrinsic/motion_planning/path_planning/data_structures:path_planner_graph",
       "//intrinsic/motion_planning/path_planning/data_structures:planner_graph_cc_proto",
       "//intrinsic/motion_planning/path_planning:kinematics_system_proxy",
@@ -7689,10 +7788,14 @@
       "//intrinsic/motion_planning/path_planning:path_planner_cc_proto",
       "//intrinsic/motion_planning/path_planning:path_planner_definitions",
       "//intrinsic/motion_planning/path_planning:validators",
+      "//intrinsic/motion_planning/path_planning:validators_config_cc_proto",
+      "//intrinsic/motion_planning/proto/v1:motion_planning_error_cc_proto",
       "//intrinsic/stats:scoped_span",
       "//intrinsic/util/proto:parse_text_proto",
       "//intrinsic/util/status:status_macros",
       "//intrinsic/util:eigen",
+      "//intrinsic/world/collision:collision_checker",
+      "//intrinsic/world/collision:collision_types",
       ":joint_interpolation_configs_cc_proto",
       ":validation",
       "@abseil-cpp//absl/log:check",
@@ -7700,6 +7803,8 @@
       "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/status:statusor",
       "@abseil-cpp//absl/strings:str_format",
+      "@abseil-cpp//absl/strings:string_view",
+      "@abseil-cpp//absl/strings:strings",
       "@abseil-cpp//absl/time:time",
       "@com_google_protobuf//:protobuf"
      ],
@@ -8243,10 +8348,12 @@
       "//intrinsic/world/proto:collision_checker_config_proto",
       "//intrinsic/world/proto:collision_settings_proto",
       "//intrinsic/world/proto:object_world_refs_proto",
+      "//intrinsic/world/proto:object_world_service_proto",
       ":compute_ik_proto",
       ":geometric_constraints_proto",
       ":motion_events_proto",
       ":motion_planner_config_proto",
+      ":motion_planning_error_proto",
       ":motion_planning_proto",
       ":motion_specification_proto",
       ":robot_specification_proto",
@@ -8529,8 +8636,12 @@
       "//intrinsic/kinematics/types:cartesian_limits",
       "//intrinsic/kinematics/types:check_joint_limits",
       "//intrinsic/kinematics/types:joint_limits",
+      "//intrinsic/math/spline:bspline",
+      "//intrinsic/math/spline:bspline_parameter_integral_transform_function",
+      "//intrinsic/math/spline:bspline_parameter_transform_function_integrand",
       "//intrinsic/math/spline:bspline_utils",
       "//intrinsic/math:almost_equals",
+      "//intrinsic/math:linspace",
       "//intrinsic/math:pose3",
       "//intrinsic/math:time_series_utils",
       "//intrinsic/motion_planning/path_planning:path_segment",
@@ -8774,6 +8885,7 @@
       "//intrinsic/icon/proto:cart_space_conversion",
       "//intrinsic/icon/proto:eigen_conversion",
       "//intrinsic/icon/proto:joint_space_cc_proto",
+      "//intrinsic/kinematics/proto:frame_cartesian_limits_conversion",
       "//intrinsic/kinematics/types:cartesian_limits",
       "//intrinsic/kinematics/types:joint_limits",
       "//intrinsic/math:pose3",
@@ -8803,6 +8915,7 @@
     {
      "deps": [
       "//intrinsic/icon/proto:cart_space_proto",
+      "//intrinsic/kinematics/proto:frame_cartesian_limits_proto",
       "//intrinsic/kinematics/types:joint_limits_proto",
       "//intrinsic/math/proto:pose_proto"
      ],
@@ -9022,6 +9135,23 @@
      "name": "topp_polynomials",
      "srcs": [
       "topp_polynomials.cc"
+     ]
+    },
+    {
+     "deps": [
+      "//intrinsic/motion_planning/path_planning:path_segment",
+      ":joint_optimization_options_cc_proto",
+      "@abseil-cpp//absl/status:status",
+      "@abseil-cpp//absl/status:statusor",
+      "@abseil-cpp//absl/types:span"
+     ],
+     "hdrs": [
+      "topp_selection_criteria.h"
+     ],
+     "kind": "cc_library",
+     "name": "topp_selection_criteria",
+     "srcs": [
+      "topp_selection_criteria.cc"
      ]
     },
     {
@@ -9278,7 +9408,6 @@
       "//intrinsic/scene/proto/v1:entity_cc_proto",
       "//intrinsic/util/status:status_macros",
       "//intrinsic/world/proto:kinematics_component_cc_proto",
-      "@abseil-cpp//absl/container:flat_hash_set",
       "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/status:statusor",
       "@abseil-cpp//absl/strings:strings"
@@ -9664,12 +9793,12 @@
       "//intrinsic/scene:constants",
       "//intrinsic/util/status:status_macros",
       "//intrinsic/world/proto:kinematics_component_cc_proto",
-      "@abseil-cpp//absl/algorithm:container",
       "@abseil-cpp//absl/container:flat_hash_map",
       "@abseil-cpp//absl/container:flat_hash_set",
       "@abseil-cpp//absl/log:log",
       "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/strings:strings",
+      "@abseil-cpp//absl/types:span",
       "@com_google_protobuf//:protobuf"
      ],
      "hdrs": [
@@ -9741,6 +9870,19 @@
   "intrinsic/skills/proto": {
    "exports": [],
    "targets": [
+    {
+     "deps": [
+      "//intrinsic/geometry/proto/v1:transformed_geometry_proto",
+      "//intrinsic/geometry/proto:transformed_geometry_storage_refs_proto",
+      "//intrinsic/world/proto:entity_search_proto",
+      "//intrinsic/world/proto:object_world_refs_proto"
+     ],
+     "kind": "proto_library",
+     "name": "footprint_proto",
+     "srcs": [
+      "footprint.proto"
+     ]
+    },
     {
      "deps": [
       ":motion_targets_proto"
@@ -10104,6 +10246,8 @@
       "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/status:statusor",
       "@abseil-cpp//absl/strings:str_format",
+      "@abseil-cpp//absl/strings:string_view",
+      "@abseil-cpp//absl/strings:strings",
       "@com_google_protobuf//:protobuf"
      ],
      "hdrs": [
@@ -10493,79 +10637,6 @@
     }
    ]
   },
-  "intrinsic/utils": {
-   "exports": [],
-   "targets": [
-    {
-     "deps": [
-      "//intrinsic/eigenmath:eigenmath",
-      "//intrinsic/icon/utils:realtime_status_macro",
-      "//intrinsic/kinematics/ik:ik_solvers",
-      "//intrinsic/kinematics/ik:inverse_kinematics_factory",
-      "//intrinsic/kinematics/ik:inverse_kinematics_interface",
-      "//intrinsic/kinematics/ik:sanitize_ik",
-      "//intrinsic/kinematics/types:joint_state",
-      "//intrinsic/kinematics:group",
-      "//intrinsic/kinematics:skeleton",
-      "//intrinsic/math:pose3",
-      "//intrinsic/util/status:status_macros",
-      "//intrinsic/util:eigen",
-      "@abseil-cpp//absl/flags:flag",
-      "@abseil-cpp//absl/status:status",
-      "@abseil-cpp//absl/status:statusor",
-      "@abseil-cpp//absl/strings:str_format",
-      "@abseil-cpp//absl/strings:strings",
-      "@or_tools//ortools/base:base"
-     ],
-     "hdrs": [
-      "ik_helper.h"
-     ],
-     "kind": "cc_library",
-     "name": "ik_helper",
-     "srcs": [
-      "ik_helper.cc"
-     ]
-    }
-   ]
-  },
-  "intrinsic/utils/proto_conversion": {
-   "exports": [],
-   "targets": [
-    {
-     "deps": [
-      "//intrinsic/eigenmath:eigenmath",
-      "//intrinsic/eigenmath:pose2",
-      "//intrinsic/math:pose3",
-      "//intrinsic/messages:messages_cc_proto",
-      ":proto_conversion",
-      "@abseil-cpp//absl/status:status",
-      "@abseil-cpp//absl/status:statusor"
-     ],
-     "hdrs": [
-      "blue_wrappers.h",
-      "blue_wrappers_no_using.h"
-     ],
-     "kind": "cc_library",
-     "name": "blue_wrappers",
-     "srcs": [
-      "blue_wrappers.cc"
-     ]
-    },
-    {
-     "deps": [
-      "//intrinsic/util/status:status_macros",
-      "@abseil-cpp//absl/status:status",
-      "@abseil-cpp//absl/status:statusor",
-      "@com_google_protobuf//:protobuf"
-     ],
-     "hdrs": [
-      "proto_conversion.h"
-     ],
-     "kind": "cc_library",
-     "name": "proto_conversion"
-    }
-   ]
-  },
   "intrinsic/world": {
    "exports": [],
    "targets": [
@@ -10761,21 +10832,15 @@
       "//intrinsic/util/status:status_macros",
       "//intrinsic/util:aggregate_type",
       "//intrinsic/util:eigen",
-      "//intrinsic/world/collision/util:make_rule_set",
       "//intrinsic/world/collision:coal_collision_checker",
       "//intrinsic/world/component:attachment_component",
       "//intrinsic/world/component:collections_component",
       "//intrinsic/world/component:geometry_component",
-      "//intrinsic/world/component:kinematics_component",
       "//intrinsic/world/component:robot_component",
       "//intrinsic/world/hashing:hashing",
-      "//intrinsic/world/objects:object_world",
       "//intrinsic/world/proto:entity_search_cc_proto",
-      "//intrinsic/world/proto:kinematics_component_cc_proto",
       "//intrinsic/world/proto:world_updates_cc_proto",
-      "//intrinsic/world/service:world_service_cc_proto",
       "//intrinsic/world/util:entity_search_util",
-      "//intrinsic/world/util:walk_attachment_tree",
       ":entity",
       ":entity_id",
       ":geometry_types",
@@ -10787,7 +10852,6 @@
       "@abseil-cpp//absl/log:log",
       "@abseil-cpp//absl/status:status",
       "@abseil-cpp//absl/status:statusor",
-      "@abseil-cpp//absl/strings:str_format",
       "@abseil-cpp//absl/strings:strings"
      ],
      "hdrs": [
@@ -10811,9 +10875,11 @@
       "//intrinsic/geometry/api:fuse_geometries",
       "//intrinsic/geometry/api:geometry",
       "//intrinsic/geometry/api:geometry_options",
+      "//intrinsic/geometry/api:io",
       "//intrinsic/geometry/shapes:shapes",
       "//intrinsic/geometry/storage:dummy_storage",
       "//intrinsic/geometry/storage:geometry_deserializer",
+      "//intrinsic/geometry/storage:geometry_library",
       "//intrinsic/geometry/storage:geometry_serializer",
       "//intrinsic/geometry/storage:gzf_storage",
       "//intrinsic/kinematics:skeleton",
@@ -10970,12 +11036,12 @@
     {
      "deps": [
       "//intrinsic/eigenmath:eigenmath",
+      "//intrinsic/kinematics/ik:ik_helper",
       "//intrinsic/kinematics/types:joint_state",
       "//intrinsic/kinematics/types:state_rn",
       "//intrinsic/kinematics:skeleton",
       "//intrinsic/math:pose3",
       "//intrinsic/util:macros",
-      "//intrinsic/utils:ik_helper",
       "//intrinsic/world:entity_id",
       "//intrinsic/world:kinematic_world_views",
       "//intrinsic/world:kinematics_builder",
@@ -11135,6 +11201,8 @@
       "//intrinsic/eigenmath:eigenmath",
       "//intrinsic/eigenmath:random_number_utils",
       "//intrinsic/geometry/api:affine_transform_of_geometry",
+      "//intrinsic/geometry/api:axis_aligned_bounding_box_3d",
+      "//intrinsic/geometry/api:compute_axis_aligned_bounding_box_3d",
       "//intrinsic/geometry/api:file_io",
       "//intrinsic/geometry/api:geometry",
       "//intrinsic/geometry/api:shape_factory",
@@ -11399,7 +11467,12 @@
     },
     {
      "deps": [
-      "//intrinsic/world/proto:collision_action_cc_proto"
+      "//intrinsic/world/collision:collision_context_cc_proto",
+      "//intrinsic/world/proto:collision_action_cc_proto",
+      "@abseil-cpp//absl/algorithm:container",
+      "@abseil-cpp//absl/container:flat_hash_set",
+      "@abseil-cpp//absl/container:inlined_vector",
+      "@com_google_protobuf//:protobuf"
      ],
      "hdrs": [
       "rule_set_util.h"
@@ -11421,7 +11494,6 @@
       "//intrinsic/math:proto_conversion",
       "//intrinsic/util/status:status_macros",
       "//intrinsic/util:proto_time",
-      "//intrinsic/utils/proto_conversion:blue_wrappers",
       "//intrinsic/world/proto:attachment_component_cc_proto",
       "//intrinsic/world:entity_id",
       "@abseil-cpp//absl/flags:flag",
@@ -11509,6 +11581,7 @@
       "//intrinsic/geometry/api:geometry_options",
       "//intrinsic/geometry/api:io",
       "//intrinsic/geometry/proto/v1:geometry_cc_proto",
+      "//intrinsic/geometry/proto/v1:geometry_storage_refs_cc_proto",
       "//intrinsic/geometry/proto/v1:transformed_geometry_cc_proto",
       "//intrinsic/geometry/storage:geometry_deserializer",
       "//intrinsic/geometry/storage:geometry_serializer",
@@ -11778,6 +11851,7 @@
      "deps": [
       "//intrinsic/math:pose3",
       "//intrinsic/scene/sdf:sdf_util",
+      "//intrinsic/simulation/gazebo:type_conversion",
       "//intrinsic/util/status:status_macros",
       "//intrinsic/world/component:kinematics_component",
       "//intrinsic/world/proto:kinematics_component_cc_proto",
@@ -11994,6 +12068,7 @@
       "//intrinsic/util/status:status_builder",
       "//intrinsic/util/status:status_macros",
       "//intrinsic/util:macros",
+      "//intrinsic/world/collision/util:rule_set_util",
       "//intrinsic/world/collision:coal_collision_checker",
       "//intrinsic/world/collision:collision_check_cache",
       "//intrinsic/world/collision:collision_checker",
@@ -12505,6 +12580,36 @@
     },
     {
      "deps": [
+      "//intrinsic/icon/proto:cart_space_proto",
+      "//intrinsic/kinematics/types:joint_limits_proto",
+      "//intrinsic/kubernetes/generator/proto:auth_options_proto",
+      "//intrinsic/math/proto:pose_proto",
+      "//intrinsic/resources/proto:geometric_resource_data_proto",
+      "//intrinsic/skills/proto:footprint_proto",
+      ":collision_settings_proto",
+      ":geometry_component_proto",
+      ":kinematics_component_proto",
+      ":object_world_refs_proto",
+      ":object_world_updates_proto",
+      ":physics_component_proto",
+      ":ppr_component_proto",
+      ":robot_payload_proto",
+      ":sensor_component_proto",
+      ":simulation_component_proto",
+      "@com_google_googleapis//google/api:annotations_proto",
+      "@com_google_googleapis//google/rpc:status_proto",
+      "@com_google_protobuf//:any_proto",
+      "@com_google_protobuf//:empty_proto",
+      "@com_google_protobuf//:timestamp_proto"
+     ],
+     "kind": "proto_library",
+     "name": "object_world_service_proto",
+     "srcs": [
+      "object_world_service.proto"
+     ]
+    },
+    {
+     "deps": [
       ":object_world_updates_proto"
      ],
      "kind": "cc_proto_library",
@@ -12754,7 +12859,6 @@
     {
      "deps": [
       "//intrinsic/math/proto:pose_proto",
-      ":collision_settings_proto",
       ":entity_search_proto"
      ],
      "kind": "proto_library",
@@ -12780,7 +12884,8 @@
       "//intrinsic/world/proto:robot_payload_cc_proto",
       ":robot_payload_base",
       "@abseil-cpp//absl/status:status",
-      "@abseil-cpp//absl/status:statusor"
+      "@abseil-cpp//absl/status:statusor",
+      "@abseil-cpp//absl/strings:strings"
      ],
      "hdrs": [
       "robot_payload.h"
@@ -12805,34 +12910,6 @@
      "name": "robot_payload_base",
      "srcs": [
       "robot_payload_base.cc"
-     ]
-    }
-   ]
-  },
-  "intrinsic/world/service": {
-   "exports": [],
-   "targets": [
-    {
-     "deps": [
-      ":world_service_proto"
-     ],
-     "kind": "cc_proto_library",
-     "name": "world_service_cc_proto"
-    },
-    {
-     "deps": [
-      "//intrinsic/math/proto:pose_proto",
-      "//intrinsic/world/proto:collections_component_proto",
-      "//intrinsic/world/proto:physics_component_proto",
-      "//intrinsic/world/proto:sensor_component_proto",
-      "//intrinsic/world/proto:world_entity_proto",
-      "//intrinsic/world/proto:world_updates_proto",
-      "//intrinsic/world:proto"
-     ],
-     "kind": "proto_library",
-     "name": "world_service_proto",
-     "srcs": [
-      "world_service.proto"
      ]
     }
    ]

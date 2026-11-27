@@ -158,9 +158,9 @@ def split_label(label):
 
 
 def unify_pkg(pkg):
-  """intrinsic_sdk/intrinsic/foo -> intrinsic/foo."""
+  """Maps module-relative package paths to their shared include tree."""
   first, _, rest = pkg.partition("/")
-  if first.startswith("intrinsic_") and rest.startswith("intrinsic"):
+  if first.startswith("intrinsic_") and rest.startswith(("intrinsic", "third_party/")):
     return rest
   return pkg
 

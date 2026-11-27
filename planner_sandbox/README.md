@@ -61,8 +61,9 @@ motions { name: "release" detach { object: "box" } }   # box stays where it is
 * Relative paths are relative to the scenario file.
 * `model://` URIs in SDF/URDF are looked up in the scenario directory,
   `--asset_root` dirs, the checkout root, and each `intrinsic_*/` directory.
-  So `model://intrinsic/robot_definitions/ur/ur5e` and the assets under
-  `intrinsic/models` work as-is.
+  The example scenarios use the UR5e model in `scenarios/ur5e` and the
+  matching `scenarios/ur5e_world_updates.pbtxt` from the original test world.
+  Its meshes come from `third_party/universal_robots/ur5e`.
 * The world updates set things the planner needs: the robot tip, IK solver key,
   self-collision exclusions, and object names. See
   `intrinsic/skills/apps/test_data/ur5e_world_updates.pbtxt`. SDF models only

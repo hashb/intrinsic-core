@@ -19,7 +19,7 @@ limitations under the License.
   <world name="default">
     <model name="my_robot">
       <include>
-        <uri>model://intrinsic/robot_definitions/ur/ur5e</uri>
+        <uri>model://ur5e</uri>
       </include>
     </model>
     <model name="pillar">

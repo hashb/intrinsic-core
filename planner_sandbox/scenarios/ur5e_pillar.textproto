@@ -9,7 +9,7 @@
 scene {
   sdf: "ur5e_pillar.sdf"
   generate_group_ids: true
-  world_updates_files: "../../intrinsic/skills/apps/test_data/ur5e_world_updates.pbtxt"
+  world_updates_files: "ur5e_world_updates.pbtxt"
 }
 
 robot: "my_robot"

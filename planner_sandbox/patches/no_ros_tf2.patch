@@ -8,7 +8,7 @@
  #include "google/protobuf/io/coded_stream.h"
  #include "google/protobuf/io/zero_copy_stream_impl_lite.h"
  #include "intrinsic/eigenmath/types.h"
-@@ -69,7 +68,6 @@
+@@ -71,7 +70,6 @@
  #include "intrinsic/math/proto/transform_stamped.pb.h"
  #include "intrinsic/math/proto/vector3.pb.h"
  #include "intrinsic/math/proto_conversion.h"
@@ -16,7 +16,7 @@
  #include "intrinsic/util/aggregate_type.h"
  #include "intrinsic/util/macros.h"
  #include "intrinsic/util/object_store/object_ref.h"
-@@ -117,10 +115,7 @@
+@@ -119,10 +117,7 @@
  #include "intrinsic/world/proto/world_entity.pb.h"
  #include "intrinsic/world/proto/world_fragment.pb.h"
  #include "intrinsic/world/world.pb.h"
@@ -27,7 +27,7 @@
  
  namespace intrinsic {
  using ::intrinsic_proto::TFMessage;
-@@ -1775,44 +1770,12 @@
+@@ -1768,44 +1763,12 @@
  absl::Status World::GetTransform(AttachmentEntityId a_handle,
                                   AttachmentEntityId b_handle, absl::Time t,
                                   tf2::Stamped<Pose3d>& output) const {
@@ -78,7 +78,7 @@
    return absl::OkStatus();
  }
  
-@@ -2052,22 +2015,9 @@
+@@ -2045,22 +2008,9 @@
  
  absl::Status World::UpdateTransformBuffer(
      const intrinsic_proto::TFMessage& tf_message) const {
@@ -136,7 +136,7 @@
  }  // namespace world_internal
 --- a/intrinsic/world/internal/inner_world.cc
 +++ b/intrinsic/world/internal/inner_world.cc
-@@ -41,7 +41,6 @@
+@@ -42,7 +42,6 @@
  #include "intrinsic/world/internal/world_acl.h"
  #include "intrinsic/world/world_acl_spec.h"
  #include "intrinsic/world/world_entity_acl_spec.h"
@@ -144,7 +144,7 @@
  
  namespace intrinsic {
  namespace world_internal {
-@@ -332,7 +331,6 @@
+@@ -334,7 +333,6 @@
    return absl::OkStatus();
  }
  
